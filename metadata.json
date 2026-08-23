@@ -1,0 +1,11 @@
+{
+  "name": "LG Habib — Shop Inventory & Profit Manager",
+  "description": "Professional inventory, cost pricing, wholesale margins, stock control, and profit tracking management web app",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
